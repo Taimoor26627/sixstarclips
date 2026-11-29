@@ -615,7 +615,7 @@
    "source": "https://www.twitch.tv/lacy/clip/FlaccidTubularGerbilMoreCowbell-ZnsEqpqa-F1GYqrF",
    "publish_at": "2026-11-29T04:00:00Z",
    "campaign": false,
-   "alerted": false,
+   "alerted": true,
    "parts": [
     "2026292110",
     "1749979550"
@@ -631,7 +631,7 @@
    "source": "https://www.twitch.tv/lacy/clip/CharmingAverageLampRiPepperonis-bxwarySi-LHfOrIf",
    "publish_at": "2026-11-29T08:00:00Z",
    "campaign": true,
-   "alerted": false
+   "alerted": true
   },
   "combo_845162a55812": {
    "at": "2026-11-28T16:53:58.548096+00:00",
@@ -643,7 +643,7 @@
    "source": "https://www.twitch.tv/clix/clip/AmusedSpikyMeerkatBigBrother-7FMWQabNRJ3gubYw",
    "publish_at": "2026-11-29T12:00:00Z",
    "campaign": false,
-   "alerted": false,
+   "alerted": true,
    "parts": [
     "1749979550",
     "2089300641"
@@ -694,6 +694,42 @@
     "971889614",
     "2393476211"
    ]
+  },
+  "2393476211": {
+   "at": "2026-11-29T13:16:52.682865+00:00",
+   "login": "ishowspeed",
+   "views_at_pick": 88679,
+   "hook": "\"Bro, it's so far, you know?\"",
+   "title": "IShowSpeed: \"Bro, it's so far, you know?\" in GTA 6 😭",
+   "youtube_id": "6FAN5eYVg7M",
+   "source": "https://www.twitch.tv/ishowspeed/clip/BombasticSpookyAlpacaBibleThump-Ro8z9XgpJAAF_WGU",
+   "publish_at": "2026-11-30T04:00:00Z",
+   "campaign": false,
+   "alerted": false
+  },
+  "602736657": {
+   "at": "2026-11-29T13:19:23.551203+00:00",
+   "login": "kaicenat",
+   "views_at_pick": 47358,
+   "hook": "chat saw it before Kai Cenat did",
+   "title": "Chat saw it before Kai Cenat did in GTA 6 😭",
+   "youtube_id": "Z8BertdnE3A",
+   "source": "https://www.twitch.tv/kaicenat/clip/DarlingPreciousKoupreyPrimeMe-m1DN36ODehi9lEZX",
+   "publish_at": "2026-11-30T08:00:00Z",
+   "campaign": true,
+   "alerted": false
+  },
+  "4141049941": {
+   "at": "2026-11-29T13:22:37.775998+00:00",
+   "login": "lacy",
+   "views_at_pick": 28029,
+   "hook": "\"No way it locks here\"",
+   "title": "Lacy: \"No way it locks here\" in GTA 6 😭",
+   "youtube_id": "0COX6I700Wg",
+   "source": "https://www.twitch.tv/lacy/clip/CredulousKawaiiTriangleFUNgineer-Zys54vtw1G4OmIkN",
+   "publish_at": "2026-11-30T12:00:00Z",
+   "campaign": true,
+   "alerted": false
   }
  }
 }
