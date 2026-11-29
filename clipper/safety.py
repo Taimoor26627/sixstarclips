@@ -42,7 +42,7 @@ def keyword_check(title, transcript):
             return False, f"{cat} ('{m.group(0)}')"
     words = max(1, len(transcript.split()))
     swears = len(SWEAR.findall(transcript))
-    if swears >= 6 or (words >= 20 and swears / words > 0.08):
+    if swears >= 8 or (words >= 20 and swears / words > 0.15):   # the rest gets muted
         return False, f"too much swearing ({swears} in {words} words)"
     return True, ""
 

@@ -468,7 +468,9 @@ def cmd_run(args):
 
             from . import safety
             said = (" ".join(x.get("_text", "") for x in g["clips"]) if kind == "combo" else transcript)
-            ok, why = safety.check(out_path, title, said, workdir)
+            raw_titles = (" ".join(x.get("title", "") for x in g["clips"]) if kind == "combo"
+                          else c.get("title", ""))
+            ok, why = safety.check(out_path, f"{title} | clip named: {raw_titles}", said, workdir)
             if not ok:
                 print(f"  SKIPPED (guidelines): {why}")
                 state["posted"][c["id"]] = {"at": select.now_utc().isoformat(), "login": s["login"],

@@ -84,6 +84,9 @@ jobs:
             python -m clipper learn || true
             python -m clipper run --batch --max-posts "${{ github.event.inputs.count || '6' }}" \
               ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }}
+          elif [ "${{ contains(github.event.head_commit.message, '[claude]') }}" = "true" ]; then
+            claude -p "Reply with the word hello" --output-format text; echo "exit=$?"
+            claude -p "Reply with the word hello" --output-format json 2>&1 | head -c 800; echo
           elif [ "${{ contains(github.event.head_commit.message, '[batch]') }}" = "true" ]; then
             python -m clipper run --batch --max-posts 3
           elif [ "${{ contains(github.event.head_commit.message, '[now]') }}" = "true" ]; then
