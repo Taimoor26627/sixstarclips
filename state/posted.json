@@ -767,7 +767,7 @@
    "source": "https://www.twitch.tv/kaicenat/clip/DarlingPreciousKoupreyPrimeMe-m1DN36ODehi9lEZX",
    "publish_at": "2026-11-29T16:00:00Z",
    "campaign": true,
-   "alerted": false,
+   "alerted": true,
    "parts": [
     "602736657",
     "865842615",
@@ -795,7 +795,7 @@
    "source": "https://www.twitch.tv/kaicenat/clip/SincereMoldyGaragePartyTime-C2fuK1XJ2UtVfHel",
    "publish_at": "2026-11-29T20:00:00Z",
    "campaign": true,
-   "alerted": false,
+   "alerted": true,
    "stats": {
     "views": 0,
     "likes": 0,
@@ -918,6 +918,40 @@
    "title": "YourRAGE: \"Ho -ho -ho -ho -hey!\" in GTA 6 🤣",
    "rejected": "too much swearing (2 in 22 words)",
    "source": "https://www.twitch.tv/yourragegaming/clip/SpinelessLongRhinocerosDansGame-qDsc_4GiLekszxVB"
+  },
+  "971889614": {
+   "at": "2026-11-29T22:42:23.720089+00:00",
+   "login": "ishowspeed",
+   "views_at_pick": 79662,
+   "hook": "\"Hey No, that's my what what\"",
+   "title": "IShowSpeed: \"Hey No, that's my what what\" in GTA 6 😭",
+   "youtube_id": "4MKUpQqe_N4",
+   "source": "https://www.twitch.tv/ishowspeed/clip/OnerousEncouragingKeyboardOSkomodo-4rg8jTATQ5xQiW3R",
+   "publish_at": "2026-11-30T16:00:00Z",
+   "campaign": false,
+   "alerted": false
+  },
+  "combo_3b8556e17749": {
+   "at": "2026-11-29T22:44:44.886708+00:00",
+   "login": "versus",
+   "views_at_pick": 92414,
+   "hook": "3 streamers vs NPCs",
+   "title": "IShowSpeed vs Lacy vs Clix: Who Handled Npcs Better in GTA 6? 😭",
+   "youtube_id": "ah3kZc2LVgc",
+   "source": "https://www.twitch.tv/ishowspeed/clip/PrettyZanyClamANELE-2-oU00I2wzBdbVEA",
+   "publish_at": "2026-11-30T20:00:00Z",
+   "campaign": false,
+   "alerted": false,
+   "parts": [
+    "3542798666",
+    "2026292110",
+    "1749979550"
+   ],
+   "streamers": [
+    "ishowspeed",
+    "lacy",
+    "clix"
+   ]
   }
  }
 }
