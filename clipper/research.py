@@ -57,7 +57,7 @@ def _videos(ids):
     ids = [i for i in ids if i]
     for i in range(0, len(ids), 50):
         chunk = ",".join(ids[i:i + 50])
-        data = api(f"/v3/videos?part=statistics,snippet,status&id={chunk}")
+        data = api(f"/v3/videos?part=statistics,snippet,status,contentDetails&id={chunk}")
         for v in data.get("items", []):
             st = v.get("statistics", {})
             out[v["id"]] = {
@@ -67,6 +67,10 @@ def _videos(ids):
                 "title": v.get("snippet", {}).get("title", ""),
                 "channel": v.get("snippet", {}).get("channelTitle", ""),
                 "privacy": v.get("status", {}).get("privacyStatus", ""),
+                "upload": v.get("status", {}).get("uploadStatus", ""),
+                "rejected": v.get("status", {}).get("rejectionReason", ""),
+                "age_restricted": v.get("contentDetails", {}).get("contentRating", {}).get("ytRating", "") == "ytAgeRestricted",
+                "blocked_in": len(v.get("contentDetails", {}).get("regionRestriction", {}).get("blocked", []) or []),
             }
     return out
 
@@ -78,8 +82,11 @@ def our_stats(state):
     now = now_utc().isoformat()
     for v in state["posted"].values():
         s = stats.get(v.get("youtube_id"))
+        if not s and v.get("youtube_id") in ids:
+            v["stats"] = {**(v.get("stats") or {}), "removed": True}
         if s:
-            v["stats"] = {k: s[k] for k in ("views", "likes", "comments", "privacy")}
+            v["stats"] = {k: s[k] for k in ("views", "likes", "comments", "privacy", "upload", "rejected",
+                                            "age_restricted", "blocked_in")}
             v["stats_at"] = now
     return stats
 
