@@ -584,7 +584,7 @@
    "source": "https://www.twitch.tv/kaicenat/clip/MistyFastChickpeaBatChest-1l50Cnz_nbghKxmh",
    "publish_at": "2026-11-28T20:00:00Z",
    "campaign": true,
-   "alerted": false,
+   "alerted": true,
    "stats": {
     "views": 0,
     "likes": 0,
@@ -603,7 +603,7 @@
    "source": "https://www.twitch.tv/ishowspeed/clip/HumbleGeniusStrawberryBleedPurple-CYhEi_LZY9mbAQxo",
    "publish_at": "2026-11-29T00:00:00Z",
    "campaign": false,
-   "alerted": false
+   "alerted": true
   },
   "combo_67aa9ffd5ea1": {
    "at": "2026-11-28T07:38:19.090858+00:00",
@@ -664,6 +664,35 @@
     "602736657",
     "865842615",
     "3422080430"
+   ]
+  },
+  "3422080430": {
+   "at": "2026-11-29T01:15:54.242198+00:00",
+   "login": "kaicenat",
+   "views_at_pick": 83826,
+   "hook": "\"Are you a professional Lucia?\"",
+   "title": "Kai Cenat: \"Are you a professional Lucia?\" in GTA 6 💀",
+   "youtube_id": "TcdSF5Ko014",
+   "source": "https://www.twitch.tv/kaicenat/clip/SincereMoldyGaragePartyTime-C2fuK1XJ2UtVfHel",
+   "publish_at": "2026-11-29T20:00:00Z",
+   "campaign": true,
+   "alerted": false
+  },
+  "combo_3356b0966d0c": {
+   "at": "2026-11-29T01:18:52.300036+00:00",
+   "login": "top3",
+   "views_at_pick": 234605,
+   "hook": "IShowSpeed's 3 craziest GTA 6 moments",
+   "title": "IShowSpeed's 3 Craziest GTA 6 Moments So Far 😭💀",
+   "youtube_id": "12W2lbkfCGI",
+   "source": "https://www.twitch.tv/ishowspeed/clip/SecretiveSmokyLeopardSwiftRage-Vn4fCraIy0taKZHp",
+   "publish_at": "2026-11-30T00:00:00Z",
+   "campaign": false,
+   "alerted": false,
+   "parts": [
+    "2726904039",
+    "971889614",
+    "2393476211"
    ]
   }
  }
