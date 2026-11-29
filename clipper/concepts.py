@@ -154,7 +154,17 @@ def plan(pool, cfg, state, want):
     if not got:
         print("  concepts: no model answer, using keyword matching")
         got = _fallback_plan(pool, want, kinds)
-    fresh = [g for g in got if _ids(g["clips"]) not in state["posted"]]
+    # No repeat countdown of the same streamer within 3 days.
+    from datetime import timedelta
+    since = (select.now_utc() - timedelta(days=3)).isoformat()
+    recent_top3 = set()
+    for v in state["posted"].values():
+        if v.get("login") == "top3" and v.get("at", "") >= since:
+            recent_top3 |= set(v.get("streamers") or [])
+            recent_top3.add((v.get("title") or "").split("'s 3")[0].lower())
+    fresh = [g for g in got if _ids(g["clips"]) not in state["posted"]
+             and not (g["type"] == "top3" and (g["clips"][0]["_streamer"]["login"] in recent_top3
+                                              or g["clips"][0]["_streamer"]["name"].lower() in recent_top3))]
     for g in fresh:
         g["id"] = _ids(g["clips"])
         if not g["hook"]:

@@ -60,7 +60,9 @@ def make_short(src, workdir, out_path, hook, credit, cfg, layout="blur", facecam
     ass_path = os.path.join(workdir, "subs.ass")
     with open(ass_path, "w", encoding="utf-8") as f:
         f.write(ass)
-    render.render(src, ass_path, out_path, cfg, layout=layout, facecam=facecam, fonts_dir=FONTS)
+    mute = [(max(0.0, w["start"] - 0.05), w["end"] + 0.05) for w in words
+            if captions.censor(w["word"]) != w["word"]]
+    render.render(src, ass_path, out_path, cfg, layout=layout, facecam=facecam, fonts_dir=FONTS, mute=mute)
     return dur, " ".join(w["word"] for w in words)
 
 
@@ -392,6 +394,8 @@ def cmd_run(args):
             print(f"\nPlanning {want_c} multi-clip Shorts from {len(ranked)} clips...")
             model = cfg["captions"].get("model", "small")
             pool = concepts.prepare(ranked, lambda p, lang: captions.transcribe(p, model, lang), poolroot)
+            from . import safety
+            pool = [c for c in pool if safety.keyword_check(c.get("title", ""), c.get("_text", ""))[0]]
             try:
                 combos = concepts.plan(pool, cfg, state, want_c)
             except Exception:  # noqa: BLE001
@@ -400,7 +404,9 @@ def cmd_run(args):
             rest = [c for c in rest if c["id"] not in used]
             for g in combos:
                 print(f"  concept: {g['type']}: {g['title']}")
-    singles = queued[:n] + select.pick(rest, max(0, n - len(queued) - len(combos)), now)
+    need = max(0, n - len(queued) - len(combos))
+    picked = select.pick(rest, need + 4, now)       # a few spares in case a clip fails the safety check
+    singles, spares = queued[:n] + picked[:need], picked[need:]
     items = [("single", c) for c in singles]
     for k, g in enumerate(combos):    # spread the multi-clip Shorts through the day
         items.insert(min(len(items), 1 + 2 * k), ("combo", g))
@@ -412,7 +418,9 @@ def cmd_run(args):
     pub = cfg["publish"]
     rows, done = [], []
     slots = next_slots(cfg, state, len(items)) if args.batch else []
-    for kind, c in items:
+    queue_items = list(items)
+    while queue_items:
+        kind, c = queue_items.pop(0)
         if kind == "combo":
             g = c
             g["campaign"] = g["type"] == "top3" and bool(g["clips"][0]["_streamer"].get("campaign"))
@@ -458,6 +466,19 @@ def cmd_run(args):
                                    facecam=s.get("facecam"), disclosure=disclosure, language=lang)
                 desc, tags = select.describe(c, s, cfg)
 
+            from . import safety
+            said = (" ".join(x.get("_text", "") for x in g["clips"]) if kind == "combo" else transcript)
+            ok, why = safety.check(out_path, title, said, workdir)
+            if not ok:
+                print(f"  SKIPPED (guidelines): {why}")
+                state["posted"][c["id"]] = {"at": select.now_utc().isoformat(), "login": s["login"],
+                                            "title": title, "rejected": why, "source": c.get("url")}
+                st.save(state)
+                rows.append(f"| - | {s['name']} | SKIPPED ({why}): {title} | - | - |")
+                if spares:
+                    queue_items.insert(0, ("single", spares.pop(0)))
+                continue
+            print(f"  guideline check passed: {why}")
             publish_at = slots.pop(0) if slots else immediate_time()
             yt_id = None
             if not args.dry_run:
@@ -477,6 +498,7 @@ def cmd_run(args):
                 st.record(state, c, s["login"], hook, title, yt_id, publish_at, bool(s.get("campaign")))
                 if kind == "combo":
                     state["posted"][c["id"]]["parts"] = [x["id"] for x in g["clips"]]
+                    state["posted"][c["id"]]["streamers"] = [x["_streamer"]["login"] for x in g["clips"]]
                 st.save(state)
             done.append({"s": s, "title": title, "desc": desc, "yt_id": yt_id, "publish_at": publish_at,
                          "out": out_path})

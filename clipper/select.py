@@ -87,10 +87,11 @@ def ask_llm(prompt, timeout=120):
     workflow's own GITHUB_TOKEN). Returns text or None."""
     if shutil.which("claude") and (os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") or os.environ.get("ANTHROPIC_API_KEY")):
         try:
-            out = subprocess.run(["claude", "-p", prompt, "--output-format", "text"],
-                                 capture_output=True, text=True, timeout=timeout).stdout
-            if out.strip():
-                return out
+            r = subprocess.run(["claude", "-p", prompt, "--output-format", "text"],
+                               capture_output=True, text=True, timeout=timeout)
+            if r.stdout.strip():
+                return r.stdout
+            print(f"  claude gave no answer (exit {r.returncode}): {r.stderr[:300]}")
         except Exception as e:  # noqa: BLE001
             print(f"  claude skipped: {e}")
     token = os.environ.get("GITHUB_TOKEN")
@@ -138,7 +139,9 @@ TITLE_RULES = (
     "'NPC Did NOT Let YourRage Slide After He Kicked His Car in GTA 6 😂😭'. "
     "Never use vague templates like 'can't believe what happened' or 'lost it'. "
     "The on-screen hook is different from the title: max 6 words, a bold claim or question that makes "
-    "people stop scrolling, no emoji. No story spoilers, no lies, no 'official'."
+    "people stop scrolling, no emoji. No story spoilers, no lies, no 'official'. "
+    "Keep it family-friendly: no swear words, no sexual words or innuendo, no 'gyatt', no slurs, "
+    "nothing about killing civilians."
 )
 
 

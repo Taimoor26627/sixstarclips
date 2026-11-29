@@ -50,7 +50,7 @@ def video_filter(layout, w, h, facecam, ass_name, fonts_dir, fps):
     )
 
 
-def render(src, ass_path, out_path, cfg, layout="blur", facecam=None, fonts_dir="assets/fonts"):
+def render(src, ass_path, out_path, cfg, layout="blur", facecam=None, fonts_dir="assets/fonts", mute=None):
     w, h, dur, has_audio = probe(src)
     workdir = os.path.dirname(ass_path)
     rcfg = cfg.get("render", {})
@@ -62,7 +62,11 @@ def render(src, ass_path, out_path, cfg, layout="blur", facecam=None, fonts_dir=
         cmd += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]
     cmd += ["-filter_complex", vf, "-map", "[v]"]
     if has_audio:
-        cmd += ["-map", "0:a:0", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11"]
+        af = "loudnorm=I=-14:TP=-1.5:LRA=11"
+        if mute:   # silence swear words (YouTube age-restricts clips focused on swearing)
+            cond = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in mute)
+            af = f"volume=enable='{cond}':volume=0," + af
+        cmd += ["-map", "0:a:0", "-af", af]
     else:
         cmd += ["-map", "1:a:0"]
     cmd += [

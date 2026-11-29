@@ -61,7 +61,10 @@ jobs:
 
       - name: Install Claude Code (only if a Claude token is set)
         if: ${{ env.HAS_CLAUDE == 'true' }}
-        run: npm install -g @anthropic-ai/claude-code
+        run: |
+          curl -fsSL https://claude.ai/install.sh | bash
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          "$HOME/.local/bin/claude" --version
 
       - name: Make and schedule clips
         env:
