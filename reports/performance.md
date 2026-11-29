@@ -18,3 +18,13 @@
 | 0 | 0 | top3 | IShowSpeed's 3 Craziest GTA 6 Moments So Far 😭💀 | https://youtube.com/shorts/aUJv9RRAcPI |
 | 0 | 0 | clix | Clix can't believe what just happened in GTA 6 💀 | https://youtube.com/shorts/MfapaiM5FVY |
 | 0 | 0 | kaicenat | Nobody warned Kai Cenat about this in GTA 6 😭💀 | https://youtube.com/shorts/PUfiT-WKacE |
+| 0 | 0 | ishowspeed | IShowSpeed can't believe what just happened in GTA 6 😭 | https://youtube.com/shorts/IhVunGLo2wk |
+| 0 | 0 | versus | Lacy vs Clix: Who Handled Npcs Better in GTA 6? 😭 | https://youtube.com/shorts/aWq25cD9GGA |
+| 0 | 0 | lacy | Lacy: Whats he doing in GTA 6 🤣 | https://youtube.com/shorts/whQESF9VHbw |
+| 0 | 0 | versus | Clix vs YourRAGE: Who Handled Npcs Better in GTA 6? 😭 | https://youtube.com/shorts/rsXGmhjFbxI |
+| 0 | 0 | top3 | Kai Cenat's 3 Craziest GTA 6 Moments So Far 😭💀 | https://youtube.com/shorts/RRB50cVvD18 |
+| 0 | 0 | kaicenat | Kai Cenat: "Are you a professional Lucia?" in GTA 6 💀 | https://youtube.com/shorts/TcdSF5Ko014 |
+| 0 | 0 | top3 | IShowSpeed's 3 Craziest GTA 6 Moments So Far 😭💀 | https://youtube.com/shorts/12W2lbkfCGI |
+| 0 | 0 | ishowspeed | IShowSpeed: "Bro, it's so far, you know?" in GTA 6 😭 | https://youtube.com/shorts/6FAN5eYVg7M |
+| 0 | 0 | kaicenat | Chat saw it before Kai Cenat did in GTA 6 😭 | https://youtube.com/shorts/Z8BertdnE3A |
+| 0 | 0 | lacy | Lacy: "No way it locks here" in GTA 6 😭 | https://youtube.com/shorts/0COX6I700Wg |

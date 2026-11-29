@@ -1,9 +1,9 @@
 # Audience research (top GTA 6 Shorts about each streamer)
 
-## Kai Cenat (weight x1.49)
+## Kai Cenat (weight x1.46)
 - Median views of top Shorts: 2,981,442; best: 12,683,492
 - What works: ishowspeed, trailer, like, official
-- Our average: 3 over 1 posts
+- Our average: 1 over 2 posts
 
   - Kai Cenat & IShowSpeed Got The Same GTA 6 Ending! 💔 (12,683,492 views, Zylok)
   - Rakai Asks Kai Cenat For Help Since He Is Struggling To Play GTA 6! 💀😭 (5,640,986 views, DaPlug)
@@ -12,10 +12,10 @@
   - iSHOWSPEED x GTA 6 | OFFICIAL TRAILER (4,376,541 views, IShowSpeed)
   - Kai Cenat Was Hopping Fences For His GTA 6 Trailer! 😭💀 (3,785,934 views, Succesful Celebrity)
 
-## Lacy (weight x0.73)
+## Lacy (weight x0.74)
 - Median views of top Shorts: 210,728; best: 3,706,874
 - What works: about, jason, ceo, twitch, marathon, reacts, gtavi, viral
-- Our average: 0 over 1 posts
+- Our average: 0 over 2 posts
 
   - Ron Surprising Lacy With A PS5 Pro For GTA 6! 😭🎮 (3,706,874 views, Aurafy)
   - Lacy Talks To The CEO Of Twitch About GTA 6! 😲 (665,996 views, WeenZone)
@@ -27,7 +27,7 @@
 ## Clix (weight x0.77)
 - Median views of top Shorts: 265,464; best: 2,044,154
 - What works: shower, has, into, lucia
-- Our average: 0 over 1 posts
+- Our average: 0 over 3 posts
 
   - When Every Youtuber QUIT ROBLOX FOR GTA 6... (2,044,154 views, truck)
   - Jason Reacts To Lacy Getting Pepper Sprayed During Their GTA 6 Marathon😲 (625,030 views, JasonTheWeen Fan)
@@ -48,10 +48,10 @@
   - YourRage Experiences Road Rage In Gta 6!😂😭 (38,173 views, Steamer Moments )
   - Yourrage crashes his bike with lucia #yourrage #yourage #gta6 #gtavi #funny #bike #lucia # (32,802 views, Monk)
 
-## AsianJeff (weight x0.63)
+## AsianJeff (weight x0.62)
 - Median views of top Shorts: 31,359; best: 107,192
 - What works: bro, while, thinks, out, partying, btw
-- Our average: n/a over 0 posts
+- Our average: 0 over 1 posts
 
   - Bro thinks GTA 6 is Fortnite😭💔✌️#gta6 (107,192 views, AsianJeff)
   - While they’re out partying btw. #gta6 (82,479 views, AsianJeff)
@@ -60,7 +60,7 @@
   - Bro thinks it's fake 😭🥀 #AsianJeff #gta6 #memes #funny (32,807 views, CorefyYT)
   - While they're out partying btw. 😈 #AsianJeff #gta6 #shorts (32,668 views, CorefyYT)
 
-## IShowSpeed (weight x1.58)
+## IShowSpeed (weight x1.59)
 - Median views of top Shorts: 4,376,541; best: 12,683,492
 - What works: first, out, beat, finds
 - Our average: 1 over 2 posts
