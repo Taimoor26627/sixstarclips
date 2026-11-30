@@ -11,10 +11,6 @@ on:
         description: "Render only (no YouTube, no Telegram)"
         type: boolean
         default: false
-  schedule:
-    # Every ~4 hours: send "LIVE NOW" alerts, then top the YouTube schedule back up
-    # to a full day of Shorts so no slot is ever empty.
-    - cron: "4 0,4,8,12,16,20 * * *"
   push:
     # Lets Claude start a run on request by changing trigger/run-now.txt.
     branches: [main]
