@@ -201,24 +201,11 @@
    "old_channel": true
   },
   "899026078": {
-   "at": "2026-11-24T17:10:37.088960+00:00",
+   "at": "2026-11-30T07:58:40.766015+00:00",
    "login": "lacy",
-   "views_at_pick": 9183,
-   "hook": "Lacy was NOT ready for this",
-   "title": "Lacy was NOT ready for this in GTA 6",
-   "youtube_id": "8g9hV34Hl5g",
-   "source": "https://www.twitch.tv/lacy/clip/CloudyJoyousAlmondBibleThump--4P8K4-5MiTiWMjA",
-   "publish_at": "2026-11-24T20:00:00Z",
-   "campaign": true,
-   "alerted": true,
-   "stats": {
-    "views": 1,
-    "likes": 0,
-    "comments": 0,
-    "privacy": "public"
-   },
-   "stats_at": "2026-11-26T08:36:53.919908+00:00",
-   "old_channel": true
+   "title": "Lacy can't believe what just happened in GTA 6 💀",
+   "rejected": "no Claude check and no speech to check",
+   "source": "https://www.twitch.tv/lacy/clip/CloudyJoyousAlmondBibleThump--4P8K4-5MiTiWMjA"
   },
   "3141724020": {
    "at": "2026-11-24T17:11:49.300176+00:00",
@@ -818,7 +805,7 @@
    "source": "https://www.twitch.tv/ishowspeed/clip/SecretiveSmokyLeopardSwiftRage-Vn4fCraIy0taKZHp",
    "publish_at": "2026-11-30T00:00:00Z",
    "campaign": false,
-   "alerted": false,
+   "alerted": true,
    "parts": [
     "2726904039",
     "971889614",
@@ -846,7 +833,7 @@
    "source": "https://www.twitch.tv/ishowspeed/clip/BombasticSpookyAlpacaBibleThump-Ro8z9XgpJAAF_WGU",
    "publish_at": "2026-11-30T04:00:00Z",
    "campaign": false,
-   "alerted": false,
+   "alerted": true,
    "stats": {
     "views": 0,
     "likes": 0,
@@ -952,6 +939,37 @@
     "lacy",
     "clix"
    ]
+  },
+  "865842615": {
+   "at": "2026-11-30T07:58:07.274581+00:00",
+   "login": "kaicenat",
+   "views_at_pick": 47401,
+   "hook": "\"Everything you want to know?\"",
+   "title": "Kai Cenat: \"Everything you want to know?\" in GTA 6 🤣",
+   "youtube_id": "8JCGy3Tl84U",
+   "source": "https://www.twitch.tv/kaicenat/clip/ViscousCallousMuleRuleFive-HpdKHtraw_2ro91m",
+   "publish_at": "2026-12-01T00:00:00Z",
+   "campaign": true,
+   "alerted": false
+  },
+  "1033686971": {
+   "at": "2026-11-30T07:59:02.843950+00:00",
+   "login": "clix",
+   "title": "Clix broke GTA 6 💀",
+   "rejected": "sexual ('naked')",
+   "source": "https://www.twitch.tv/clix/clip/WonderfulOriginalClipzPunchTrees-_1at6XnA9uAAFgSh"
+  },
+  "2740183302": {
+   "at": "2026-11-30T07:59:31.024739+00:00",
+   "login": "kaicenat",
+   "views_at_pick": 36390,
+   "hook": "Kai Cenat's worst GTA 6 moment yet",
+   "title": "Kai Cenat's worst GTA 6 moment yet 😭💀",
+   "youtube_id": "Y2SgrsVl7tU",
+   "source": "https://www.twitch.tv/kaicenat/clip/VictoriousRamshackleBulgogiDBstyle-VMckbO6J58T9vded",
+   "publish_at": "2026-12-01T04:00:00Z",
+   "campaign": true,
+   "alerted": false
   }
  }
 }
